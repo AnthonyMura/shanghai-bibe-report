@@ -1,0 +1,12 @@
+# media originals & dev working files — not published
+raw/
+theme/
+prototype/
+tools/
+review.html
+PLAN.md
+data/*
+!data/web/
+
+# OS noise
+.DS_Store

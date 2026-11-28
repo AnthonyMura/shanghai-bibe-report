@@ -1,0 +1,1529 @@
+{
+ "title": {
+  "en": "Shanghai · Medicine of Two Millennia",
+  "ru": "Шанхай · Медицина двух тысячелетий"
+ },
+ "generated": "2026-11-28T16:32:10+08:00",
+ "days": [
+  "2026-11-26",
+  "2026-11-27",
+  "2026-11-28"
+ ],
+ "chapters": [
+  {
+   "id": "city",
+   "dates": [
+    "2026-11-26",
+    "2026-11-27"
+   ],
+   "groups": [
+    {
+     "id": "city-1",
+     "scene": "2026-11-26_01",
+     "place": "South Zhongshan Road · Xiaodongmen · Huangpu",
+     "key": "img_8415",
+     "caption": {
+      "en": "South Zhongshan Road, morning light.",
+      "ru": "Чжуншань-нань-лу, утренний свет.",
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-26 10:53:24.249000",
+      "end": "2026-11-26 10:53:24.249000"
+     },
+     "center": [
+      31.224042,
+      121.498597
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8415.HEIC",
+       "time": "2026-11-26 10:53:24.249000",
+       "gps": true,
+       "manual": false,
+       "place": "South Zhongshan Road · Xiaodongmen · Huangpu",
+       "note": null,
+       "jpg": "media/full/img_8415.jpg",
+       "thumb": "media/thumbs/img_8415.jpg"
+      }
+     ]
+    },
+    {
+     "id": "city-2",
+     "scene": "2026-11-26_02",
+     "place": "Dongdemen ferry landing · Xiaodongmen · Huangpu",
+     "key": "img_8417",
+     "caption": {
+      "en": "The Dongdemen ferry landing — the cheap way across the Huangpu.",
+      "ru": "Паром через Хуанпу. Дешёвый способ пересечь реку.",
+      "draft": true,
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-26 11:03:38.511000",
+      "end": "2026-11-26 11:03:38.511000"
+     },
+     "center": [
+      31.228486,
+      121.495919
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8417.heic",
+       "time": "2026-11-26 11:03:38.511000",
+       "gps": true,
+       "manual": false,
+       "place": "Dongdemen ferry landing · Xiaodongmen · Huangpu",
+       "note": null,
+       "jpg": "media/full/img_8417.jpg",
+       "thumb": "media/thumbs/img_8417.jpg"
+      }
+     ]
+    },
+    {
+     "id": "city-3",
+     "scene": "2026-11-26_02",
+     "place": "Dongdemen ferry landing · Xiaodongmen · Huangpu",
+     "key": "img_8418",
+     "caption": {
+      "en": "Glass towers above the autumn trees, seen from the square.",
+      "ru": "Стеклянные башни над осенними деревьями. Вид с площади.",
+      "draft": true,
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-26 11:08:40.280000",
+      "end": "2026-11-26 11:08:40.280000"
+     },
+     "center": [
+      31.230064,
+      121.493836
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8418.heic",
+       "time": "2026-11-26 11:08:40.280000",
+       "gps": true,
+       "manual": false,
+       "place": "Dongdemen ferry landing · Xiaodongmen · Huangpu",
+       "note": null,
+       "jpg": "media/full/img_8418.jpg",
+       "thumb": "media/thumbs/img_8418.jpg"
+      }
+     ]
+    },
+    {
+     "id": "city-4",
+     "scene": "2026-11-26_03",
+     "place": "雷米洋行;利名洋行 · Waitan · Huangpu",
+     "key": "img_8419",
+     "caption": {
+      "en": "The old Leimi and Liming trading houses on the Waitan.",
+      "ru": "Старые торговые дома Лэйми и Лимин на Уйдане.",
+      "draft": true,
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-26 11:21:55.731000",
+      "end": "2026-11-26 11:21:55.731000"
+     },
+     "center": [
+      31.233464,
+      121.487106
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8419.HEIC",
+       "time": "2026-11-26 11:21:55.731000",
+       "gps": true,
+       "manual": false,
+       "place": "雷米洋行;利名洋行 · Waitan · Huangpu",
+       "note": null,
+       "jpg": "media/full/img_8419.jpg",
+       "thumb": "media/thumbs/img_8419.jpg"
+      }
+     ]
+    },
+    {
+     "id": "city-5",
+     "scene": "2026-11-26_04",
+     "place": "Shanghai Concert Hall · Nanjing Donglu · Huangpu",
+     "key": "img_8420",
+     "caption": {
+      "en": "The Shanghai Concert Hall.",
+      "ru": "Шанхайский концертный зал.",
+      "draft": true,
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-26 12:02:41.205000",
+      "end": "2026-11-26 12:02:41.205000"
+     },
+     "center": [
+      31.230078,
+      121.475508
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8420.HEIC",
+       "time": "2026-11-26 12:02:41.205000",
+       "gps": true,
+       "manual": false,
+       "place": "Shanghai Concert Hall · Nanjing Donglu · Huangpu",
+       "note": null,
+       "jpg": "media/full/img_8420.jpg",
+       "thumb": "media/thumbs/img_8420.jpg"
+      }
+     ]
+    },
+    {
+     "id": "city-6",
+     "scene": "2026-11-26_04",
+     "place": "Shanghai Concert Hall · Nanjing Donglu · Huangpu",
+     "key": "img_8422",
+     "caption": {
+      "en": "Ginkgo behind the Shanghai Concert Hall — autumn color, the city towers beyond.",
+      "ru": "Гинкго за Шанхайским концертным залом — золото осени, вдали городские башни.",
+      "draft": true,
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-26 12:11:57.991000",
+      "end": "2026-11-26 12:15:58.504000"
+     },
+     "center": [
+      31.228915,
+      121.473338
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8422.HEIC",
+       "time": "2026-11-26 12:11:57.991000",
+       "gps": true,
+       "manual": false,
+       "place": "Shanghai Concert Hall · Nanjing Donglu · Huangpu",
+       "note": null,
+       "jpg": "media/full/img_8422.jpg",
+       "thumb": "media/thumbs/img_8422.jpg"
+      },
+      {
+       "file": "IMG_8423.heic",
+       "time": "2026-11-26 12:13:58.576000",
+       "gps": true,
+       "manual": false,
+       "place": "Shanghai Concert Hall · Nanjing Donglu · Huangpu",
+       "note": null,
+       "jpg": "media/full/img_8423.jpg",
+       "thumb": "media/thumbs/img_8423.jpg"
+      },
+      {
+       "file": "IMG_8425.HEIC",
+       "time": "2026-11-26 12:15:58.504000",
+       "gps": true,
+       "manual": false,
+       "place": "Shanghai Concert Hall · Nanjing Donglu · Huangpu",
+       "note": null,
+       "jpg": "media/full/img_8425.jpg",
+       "thumb": "media/thumbs/img_8425.jpg"
+      }
+     ]
+    },
+    {
+     "id": "city-7",
+     "scene": "2026-11-26_05",
+     "place": "1/10 Coffee Roaster · Ruijin Erlu · Huangpu",
+     "key": "img_8426",
+     "caption": {
+      "en": "The pedestrian overpass over the Ruijin Road crossing.",
+      "ru": "Пешеходный мост над перекрёстком на Цзиньан-лу.",
+      "draft": true,
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-26 12:33:41.617000",
+      "end": "2026-11-26 12:35:07.741000"
+     },
+     "center": [
+      31.223828,
+      121.46677
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8426.heic",
+       "time": "2026-11-26 12:33:41.617000",
+       "gps": true,
+       "manual": false,
+       "place": "1/10 Coffee Roaster · Ruijin Erlu · Huangpu",
+       "note": null,
+       "jpg": "media/full/img_8426.jpg",
+       "thumb": "media/thumbs/img_8426.jpg"
+      },
+      {
+       "file": "IMG_8427.HEIC",
+       "time": "2026-11-26 12:35:07.741000",
+       "gps": true,
+       "manual": false,
+       "place": "1/10 Coffee Roaster · Ruijin Erlu · Huangpu",
+       "note": null,
+       "jpg": "media/full/img_8427.jpg",
+       "thumb": "media/thumbs/img_8427.jpg"
+      }
+     ]
+    },
+    {
+     "id": "city-8",
+     "scene": "2026-11-26_05",
+     "place": "1/10 Coffee Roaster · Ruijin Erlu · Huangpu",
+     "key": "img_8428",
+     "caption": {
+      "en": "Fuxing Park.",
+      "ru": "Парк Фусин.",
+      "draft": true,
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-26 12:40:34.622000",
+      "end": "2026-11-26 12:40:47.528000"
+     },
+     "center": [
+      31.224612,
+      121.463928
+     ],
+     "layout": "angles",
+     "photos": [
+      {
+       "file": "IMG_8428.HEIC",
+       "time": "2026-11-26 12:40:34.622000",
+       "gps": true,
+       "manual": false,
+       "place": "1/10 Coffee Roaster · Ruijin Erlu · Huangpu",
+       "note": null,
+       "jpg": "media/full/img_8428.jpg",
+       "thumb": "media/thumbs/img_8428.jpg"
+      },
+      {
+       "file": "IMG_8429.HEIC",
+       "time": "2026-11-26 12:40:47.528000",
+       "gps": true,
+       "manual": false,
+       "place": "1/10 Coffee Roaster · Ruijin Erlu · Huangpu",
+       "note": null,
+       "jpg": "media/full/img_8429.jpg",
+       "thumb": "media/thumbs/img_8429.jpg"
+      }
+     ]
+    },
+    {
+     "id": "city-9",
+     "scene": "2026-11-26_05",
+     "place": "1/10 Coffee Roaster · Ruijin Erlu · Huangpu",
+     "key": "img_8432",
+     "caption": {
+      "en": "A cat in the park; a frieze wall along Fuxing Middle Road.",
+      "ru": "Кот в парке; стена с барельефом на Фушине-чжун-лу.",
+      "draft": true,
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-26 12:46:10.212000",
+      "end": "2026-11-26 12:49:17.518000"
+     },
+     "center": [
+      31.223691,
+      121.461689
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8432.HEIC",
+       "time": "2026-11-26 12:46:10.212000",
+       "gps": true,
+       "manual": false,
+       "place": "1/10 Coffee Roaster · Ruijin Erlu · Huangpu",
+       "note": null,
+       "jpg": "media/full/img_8432.jpg",
+       "thumb": "media/thumbs/img_8432.jpg"
+      },
+      {
+       "file": "IMG_8436.HEIC",
+       "time": "2026-11-26 12:49:17.518000",
+       "gps": true,
+       "manual": false,
+       "place": "1/10 Coffee Roaster · Ruijin Erlu · Huangpu",
+       "note": null,
+       "jpg": "media/full/img_8436.jpg",
+       "thumb": "media/thumbs/img_8436.jpg"
+      }
+     ]
+    },
+    {
+     "id": "city-10",
+     "scene": "2026-11-26_06",
+     "place": "Dong'an Road · Fenglinlu · Xuhui",
+     "key": "img_8438",
+     "caption": {
+      "en": "Fudan Shanghai Medical College — the garden pavilion and the name stone.",
+      "ru": "Шанхайский медицинский колледж Фуданя — садовый павильон и камень с названием.",
+      "draft": true,
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-26 14:10:13.390000",
+      "end": "2026-11-26 14:13:42.283000"
+     },
+     "center": [
+      31.198388,
+      121.446233
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8438.HEIC",
+       "time": "2026-11-26 14:10:13.390000",
+       "gps": true,
+       "manual": false,
+       "place": "Dong'an Road · Fenglinlu · Xuhui",
+       "note": null,
+       "jpg": "media/full/img_8438.jpg",
+       "thumb": "media/thumbs/img_8438.jpg"
+      },
+      {
+       "file": "IMG_8439.HEIC",
+       "time": "2026-11-26 14:13:30.907000",
+       "gps": true,
+       "manual": false,
+       "place": "Dong'an Road · Fenglinlu · Xuhui",
+       "note": null,
+       "jpg": "media/full/img_8439.jpg",
+       "thumb": "media/thumbs/img_8439.jpg"
+      },
+      {
+       "file": "IMG_8442.HEIC",
+       "time": "2026-11-26 14:13:42.283000",
+       "gps": true,
+       "manual": false,
+       "place": "Dong'an Road · Fenglinlu · Xuhui",
+       "note": null,
+       "jpg": "media/full/img_8442.jpg",
+       "thumb": "media/thumbs/img_8442.jpg"
+      }
+     ]
+    },
+    {
+     "id": "city-11",
+     "scene": "2026-11-26_07",
+     "place": "Lingling Road · Fenglinlu · Xuhui",
+     "key": "img_8446",
+     "caption": {
+      "en": "Shanghai Institute of Organic Chemistry, Chinese Academy of Sciences.",
+      "ru": "Шанхайский институт органической химии АН КНР.",
+      "draft": true,
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-26 14:29:51.808000",
+      "end": "2026-11-26 14:29:51.808000"
+     },
+     "center": [
+      31.193422,
+      121.45205
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8446.HEIC",
+       "time": "2026-11-26 14:29:51.808000",
+       "gps": true,
+       "manual": false,
+       "place": "Lingling Road · Fenglinlu · Xuhui",
+       "note": null,
+       "jpg": "media/full/img_8446.jpg",
+       "thumb": "media/thumbs/img_8446.jpg"
+      }
+     ]
+    },
+    {
+     "id": "city-12",
+     "scene": "2026-11-26_08",
+     "place": "South Zhongshan No. 2 Road · Wuliqiao · Huangpu",
+     "key": "img_8447",
+     "caption": {
+      "en": "The Xujiahui flyover — every column overgrown with ivy.",
+      "ru": "Эстакада Сюйцяхуэй — каждая колонна заросла плющом.",
+      "draft": true,
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-26 15:01:06.621000",
+      "end": "2026-11-26 15:01:06.621000"
+     },
+     "center": [
+      31.199011,
+      121.472228
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8447.HEIC",
+       "time": "2026-11-26 15:01:06.621000",
+       "gps": true,
+       "manual": false,
+       "place": "South Zhongshan No. 2 Road · Wuliqiao · Huangpu",
+       "note": null,
+       "jpg": "media/full/img_8447.jpg",
+       "thumb": "media/thumbs/img_8447.jpg"
+      }
+     ]
+    },
+    {
+     "id": "city-13",
+     "scene": "2026-11-27_01",
+     "place": "Yuzhu Road · Zhangjiang · Pudong",
+     "key": "img_8459",
+     "caption": {
+      "en": "The crossing at Yuzhu Road, Zhangjiang.",
+      "ru": "Перекрёсток на Юйчжу-лу, Чжанцзян.",
+      "draft": true,
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-27 10:28:24.488000",
+      "end": "2026-11-27 10:28:24.488000"
+     },
+     "center": [
+      31.203564,
+      121.596481
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8459.HEIC",
+       "time": "2026-11-27 10:28:24.488000",
+       "gps": true,
+       "manual": false,
+       "place": "Yuzhu Road · Zhangjiang · Pudong",
+       "note": null,
+       "jpg": "media/full/img_8459.jpg",
+       "thumb": "media/thumbs/img_8459.jpg"
+      }
+     ]
+    },
+    {
+     "id": "city-14",
+     "scene": "2026-11-27_01",
+     "place": "Yuzhu Road · Zhangjiang · Pudong",
+     "key": "img_8461",
+     "caption": {
+      "en": "Along the campus fence in Zhangjiang.",
+      "ru": "Вдоль забора кампуса в Чжанцзяне.",
+      "draft": true,
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-27 10:32:11.644000",
+      "end": "2026-11-27 10:32:11.644000"
+     },
+     "center": [
+      31.201878,
+      121.596031
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8461.HEIC",
+       "time": "2026-11-27 10:32:11.644000",
+       "gps": true,
+       "manual": false,
+       "place": "Yuzhu Road · Zhangjiang · Pudong",
+       "note": null,
+       "jpg": "media/full/img_8461.jpg",
+       "thumb": "media/thumbs/img_8461.jpg"
+      }
+     ]
+    },
+    {
+     "id": "city-15",
+     "scene": "2026-11-27_01",
+     "place": "Yuzhu Road · Zhangjiang · Pudong",
+     "key": "img_8463",
+     "caption": {
+      "en": "The canal by the campus, autumn plane trees on both banks.",
+      "ru": "Канал у кампуса, осенние платаны на обоих берегах.",
+      "draft": true,
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-27 10:36:34.615000",
+      "end": "2026-11-27 10:36:34.615000"
+     },
+     "center": [
+      31.199664,
+      121.596389
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8463.HEIC",
+       "time": "2026-11-27 10:36:34.615000",
+       "gps": true,
+       "manual": false,
+       "place": "Yuzhu Road · Zhangjiang · Pudong",
+       "note": null,
+       "jpg": "media/full/img_8463.jpg",
+       "thumb": "media/thumbs/img_8463.jpg"
+      }
+     ]
+    },
+    {
+     "id": "city-16",
+     "scene": "2026-11-27_02",
+     "place": "张江英桥幼儿园 · Zhangjiang · Pudong",
+     "key": "img_8512",
+     "caption": {
+      "en": "The avenue along the campus wall.",
+      "ru": "Аллея вдоль стены кампуса.",
+      "draft": true,
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-27 12:04:22.431000",
+      "end": "2026-11-27 12:04:22.431000"
+     },
+     "center": [
+      31.201944,
+      121.589364
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8512.HEIC",
+       "time": "2026-11-27 12:04:22.431000",
+       "gps": true,
+       "manual": false,
+       "place": "张江英桥幼儿园 · Zhangjiang · Pudong",
+       "note": null,
+       "jpg": "media/full/img_8512.jpg",
+       "thumb": "media/thumbs/img_8512.jpg"
+      }
+     ]
+    },
+    {
+     "id": "city-17",
+     "scene": "2026-11-27_03",
+     "place": "Jingming Road · Zhangjiang · Pudong",
+     "key": "img_8514",
+     "caption": {
+      "en": "The field behind Jingming Road.",
+      "ru": "Пустырь за Цзинмин-лу.",
+      "draft": true,
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-27 12:25:24.575000",
+      "end": "2026-11-27 12:25:24.575000"
+     },
+     "center": [
+      31.200489,
+      121.575272
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8514.HEIC",
+       "time": "2026-11-27 12:25:24.575000",
+       "gps": true,
+       "manual": false,
+       "place": "Jingming Road · Zhangjiang · Pudong",
+       "note": null,
+       "jpg": "media/full/img_8514.jpg",
+       "thumb": "media/thumbs/img_8514.jpg"
+      }
+     ]
+    },
+    {
+     "id": "city-18",
+     "scene": "2026-11-27_04",
+     "place": "龙东高架路 · Huamu · Pudong",
+     "key": "img_8519",
+     "caption": {
+      "en": "Under the Longdong elevated road.",
+      "ru": "Под виадуком Лундун.",
+      "draft": true,
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-27 12:45:23.897000",
+      "end": "2026-11-27 12:45:23.897000"
+     },
+     "center": [
+      31.2093,
+      121.568686
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8519.HEIC",
+       "time": "2026-11-27 12:45:23.897000",
+       "gps": true,
+       "manual": false,
+       "place": "龙东高架路 · Huamu · Pudong",
+       "note": null,
+       "jpg": "media/full/img_8519.jpg",
+       "thumb": "media/thumbs/img_8519.jpg"
+      }
+     ]
+    },
+    {
+     "id": "city-19",
+     "scene": "2026-11-27_05",
+     "place": "Longyang Road · Huamu · Pudong",
+     "key": "img_8522",
+     "caption": {
+      "en": "The office towers at Longyang Road.",
+      "ru": "Бизнес-башни у станции Лунъян-лу.",
+      "draft": true,
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-27 12:58:24.817000",
+      "end": "2026-11-27 12:58:24.817000"
+     },
+     "center": [
+      31.206517,
+      121.559722
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8522.HEIC",
+       "time": "2026-11-27 12:58:24.817000",
+       "gps": true,
+       "manual": false,
+       "place": "Longyang Road · Huamu · Pudong",
+       "note": null,
+       "jpg": "media/full/img_8522.jpg",
+       "thumb": "media/thumbs/img_8522.jpg"
+      }
+     ]
+    },
+    {
+     "id": "city-20",
+     "scene": "2026-11-27_06",
+     "place": "Sinopharm · Wuliqiao · Huangpu",
+     "key": "img_8527",
+     "caption": {
+      "en": "The Nanpu Bridge approach after dark.",
+      "ru": "Подъезд к мосту Наньпу в темноте.",
+      "draft": true,
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-27 19:44:18.926000",
+      "end": "2026-11-27 19:44:18.926000"
+     },
+     "center": [
+      31.197919,
+      121.474717
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8527.HEIC",
+       "time": "2026-11-27 19:44:18.926000",
+       "gps": true,
+       "manual": false,
+       "place": "Sinopharm · Wuliqiao · Huangpu",
+       "note": null,
+       "jpg": "media/full/img_8527.jpg",
+       "thumb": "media/thumbs/img_8527.jpg"
+      }
+     ]
+    },
+    {
+     "id": "city-21",
+     "scene": "2026-11-27_07",
+     "place": "South Zhongshan No. 1 Road · Wuliqiao · Huangpu",
+     "key": "img_8530",
+     "caption": {
+      "en": "The hotel lobby.",
+      "ru": "Холл отеля.",
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-27 19:59:36.429000",
+      "end": "2026-11-27 19:59:36.429000"
+     },
+     "center": [
+      31.201253,
+      121.479531
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8530.HEIC",
+       "time": "2026-11-27 19:59:36.429000",
+       "gps": true,
+       "manual": false,
+       "place": "South Zhongshan No. 1 Road · Wuliqiao · Huangpu",
+       "note": null,
+       "jpg": "media/full/img_8530.jpg",
+       "thumb": "media/thumbs/img_8530.jpg"
+      }
+     ]
+    }
+   ],
+   "count": 28
+  },
+  {
+   "id": "conference",
+   "dates": [
+    "2026-11-27",
+    "2026-11-28"
+   ],
+   "groups": [
+    {
+     "id": "conference-1",
+     "scene": "2026-11-27_01",
+     "place": "SHUTCM campus — BIBE 2026 · day 1",
+     "key": "img_8465",
+     "caption": {
+      "en": "BIBE 2026 — the session hall and the reception lounge.",
+      "ru": "BIBE 2026 — зал заседаний и приёмная гостиная.",
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-27 10:45:05.368000",
+      "end": "2026-11-27 10:49:20.508000"
+     },
+     "center": [
+      31.195968,
+      121.596166
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8465.HEIC",
+       "time": "2026-11-27 10:45:05.368000",
+       "gps": true,
+       "manual": false,
+       "place": "SHUTCM campus — BIBE 2026 · day 1",
+       "note": null,
+       "jpg": "media/full/img_8465.jpg",
+       "thumb": "media/thumbs/img_8465.jpg"
+      },
+      {
+       "file": "IMG_8466.HEIC",
+       "time": "2026-11-27 10:49:20.508000",
+       "gps": true,
+       "manual": false,
+       "place": "SHUTCM campus — BIBE 2026 · day 1",
+       "note": null,
+       "jpg": "media/full/img_8466.jpg",
+       "thumb": "media/thumbs/img_8466.jpg"
+      }
+     ]
+    },
+    {
+     "id": "conference-2",
+     "scene": "2026-11-27_01",
+     "place": "SHUTCM campus — BIBE 2026 · day 1",
+     "key": "img_8477",
+     "caption": {
+      "en": "Session rooms of the conference.",
+      "ru": "Залы секций конференции.",
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-27 11:25:23.818000",
+      "end": "2026-11-27 11:27:13.223000"
+     },
+     "center": [
+      31.195976,
+      121.595941
+     ],
+     "layout": "grid",
+     "photos": [
+      {
+       "file": "IMG_8477.HEIC",
+       "time": "2026-11-27 11:25:23.818000",
+       "gps": true,
+       "manual": false,
+       "place": "SHUTCM campus — BIBE 2026 · day 1",
+       "note": null,
+       "jpg": "media/full/img_8477.jpg",
+       "thumb": "media/thumbs/img_8477.jpg"
+      },
+      {
+       "file": "IMG_8478.HEIC",
+       "time": "2026-11-27 11:25:25.527000",
+       "gps": true,
+       "manual": false,
+       "place": "SHUTCM campus — BIBE 2026 · day 1",
+       "note": null,
+       "jpg": "media/full/img_8478.jpg",
+       "thumb": "media/thumbs/img_8478.jpg"
+      },
+      {
+       "file": "poster-3.HEIC",
+       "time": "2026-11-27 11:26:06.258000",
+       "gps": true,
+       "manual": false,
+       "place": "SHUTCM campus — BIBE 2026 · day 1",
+       "note": null,
+       "jpg": "media/full/poster-3.jpg",
+       "thumb": "media/thumbs/poster-3.jpg"
+      },
+      {
+       "file": "poster-2.HEIC",
+       "time": "2026-11-27 11:26:12.736000",
+       "gps": true,
+       "manual": false,
+       "place": "SHUTCM campus — BIBE 2026 · day 1",
+       "note": null,
+       "jpg": "media/full/poster-2.jpg",
+       "thumb": "media/thumbs/poster-2.jpg"
+      },
+      {
+       "file": "poster-1.HEIC",
+       "time": "2026-11-27 11:26:17.372000",
+       "gps": true,
+       "manual": false,
+       "place": "SHUTCM campus — BIBE 2026 · day 1",
+       "note": null,
+       "jpg": "media/full/poster-1.jpg",
+       "thumb": "media/thumbs/poster-1.jpg"
+      },
+      {
+       "file": "poster-4.HEIC",
+       "time": "2026-11-27 11:26:20.933000",
+       "gps": true,
+       "manual": false,
+       "place": "SHUTCM campus — BIBE 2026 · day 1",
+       "note": null,
+       "jpg": "media/full/poster-4.jpg",
+       "thumb": "media/thumbs/poster-4.jpg"
+      },
+      {
+       "file": "IMG_8483.HEIC",
+       "time": "2026-11-27 11:26:48.777000",
+       "gps": true,
+       "manual": false,
+       "place": "SHUTCM campus — BIBE 2026 · day 1",
+       "note": null,
+       "jpg": "media/full/img_8483.jpg",
+       "thumb": "media/thumbs/img_8483.jpg"
+      },
+      {
+       "file": "IMG_8484.HEIC",
+       "time": "2026-11-27 11:27:13.223000",
+       "gps": true,
+       "manual": false,
+       "place": "SHUTCM campus — BIBE 2026 · day 1",
+       "note": null,
+       "jpg": "media/full/img_8484.jpg",
+       "thumb": "media/thumbs/img_8484.jpg"
+      }
+     ]
+    },
+    {
+     "id": "conference-3",
+     "scene": "2026-11-27_01",
+     "place": "SHUTCM campus — BIBE 2026 · day 1",
+     "key": "img_8502",
+     "caption": {
+      "en": "A lecture — the audience; formulas on the board.",
+      "ru": "Лекция — аудитория; формулы на доске.",
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-27 11:37:28.819000",
+      "end": "2026-11-27 11:37:31.360000"
+     },
+     "center": [
+      31.196631,
+      121.593078
+     ],
+     "layout": "angles",
+     "photos": [
+      {
+       "file": "IMG_8502.HEIC",
+       "time": "2026-11-27 11:37:28.819000",
+       "gps": true,
+       "manual": false,
+       "place": "SHUTCM campus — BIBE 2026 · day 1",
+       "note": null,
+       "jpg": "media/full/img_8502.jpg",
+       "thumb": "media/thumbs/img_8502.jpg"
+      },
+      {
+       "file": "IMG_8503.HEIC",
+       "time": "2026-11-27 11:37:31.360000",
+       "gps": true,
+       "manual": false,
+       "place": "SHUTCM campus — BIBE 2026 · day 1",
+       "note": null,
+       "jpg": "media/full/img_8503.jpg",
+       "thumb": "media/thumbs/img_8503.jpg"
+      }
+     ]
+    },
+    {
+     "id": "conference-4",
+     "scene": "2026-11-28_01",
+     "place": "SHUTCM TCM Standardization Building — main hall",
+     "key": "img_8533",
+     "caption": {
+      "en": "Day two — the exhibition floor and the plenary hall.",
+      "ru": "Второй день — выставка и зал пленарных заседаний.",
+      "draft": true,
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-28 11:51:13.331000",
+      "end": "2026-11-28 11:55:07"
+     },
+     "center": [
+      31.195351,
+      121.595864
+     ],
+     "layout": "video",
+     "photos": [
+      {
+       "file": "IMG_8533.HEIC",
+       "time": "2026-11-28 11:51:13.331000",
+       "gps": true,
+       "manual": true,
+       "place": "SHUTCM TCM Standardization Building — main hall",
+       "note": "Exhibition stands during BIBE-2026: SHUTCM booth presenting the School of Artificial Intelligence for Chinese Medicine (中医药大学人工智能学院) + high-level talent recruitment poster; nearby booths incl. RMLab/睿健生物·智健云, INNOCEP. Coords = Apple Maps place converted GCJ-02 → WGS-84 (1159 Cailun Rd); verified: matches own 13:33 Nov-28 GPS within ~40 m.",
+       "jpg": "media/full/img_8533.jpg",
+       "thumb": "media/thumbs/img_8533.jpg"
+      },
+      {
+       "file": "IMG_8534.HEIC",
+       "time": "2026-11-28 11:51:56.070000",
+       "gps": true,
+       "manual": true,
+       "place": "SHUTCM TCM Standardization Building — main hall",
+       "note": "Opening ceremony of BIBE-2026 in the packed main auditorium; side screens show live English translation.",
+       "jpg": "media/full/img_8534.jpg",
+       "thumb": "media/thumbs/img_8534.jpg"
+      },
+      {
+       "file": "IMG_8536.HEIC",
+       "time": "2026-11-28 11:52:22.882000",
+       "gps": true,
+       "manual": true,
+       "place": "SHUTCM TCM Standardization Building — main hall",
+       "note": "The iFlytek 讯飞同传 live-translation wall: real-time English subtitle of a talk on AI-first imaging workflows (motion detection during CT/MR acquisition, deep-learning reconstruction/deblurring, lower dose, technicians scanning 200–300 CTs a day).",
+       "jpg": "media/full/img_8536.jpg",
+       "thumb": "media/thumbs/img_8536.jpg"
+      },
+      {
+       "file": "IMG_8537.MOV",
+       "time": "2026-11-28 11:55:07",
+       "gps": true,
+       "manual": true,
+       "place": "SHUTCM TCM Standardization Building — main hall",
+       "note": "10 s clip: opening-ceremony hall and audience, panning to the real-time translation screen.",
+       "mp4": "media/video/img_8537.mp4",
+       "poster": "media/video/img_8537.jpg"
+      }
+     ]
+    },
+    {
+     "id": "conference-5",
+     "scene": "2026-11-28_01",
+     "place": "SHUTCM TCM Standardization Building — main hall",
+     "key": "img_8539",
+     "caption": {
+      "en": "A report in the main hall.",
+      "ru": "Доклад в главном зале.",
+      "draft": true,
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-28 12:03:29.089000",
+      "end": "2026-11-28 12:03:29.089000"
+     },
+     "center": [
+      31.195351,
+      121.595864
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8539.HEIC",
+       "time": "2026-11-28 12:03:29.089000",
+       "gps": true,
+       "manual": true,
+       "place": "SHUTCM TCM Standardization Building — main hall",
+       "note": "Speaker at the podium: 李慧鑫 Li Huixin, Product Planning, Instruments & Digital Products, Intuitive Innovate Technology (Shanghai) Co. (da Vinci surgical robotics). Slide: \"二十年植根中国 引领微创外科质量前行 — Rooted in China, Building the Ecosystem, Leading the Future.\"",
+       "jpg": "media/full/img_8539.jpg",
+       "thumb": "media/thumbs/img_8539.jpg"
+      }
+     ]
+    },
+    {
+     "id": "conference-6",
+     "scene": "2026-11-28_02",
+     "place": "Hejian Road · Zhangjiang · Pudong",
+     "key": "img_8547",
+     "caption": {
+      "en": "A session room.",
+      "ru": "Зал секции.",
+      "draft": true,
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-28 13:33:22.808000",
+      "end": "2026-11-28 13:33:22.808000"
+     },
+     "center": [
+      31.195694,
+      121.595658
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8547.HEIC",
+       "time": "2026-11-28 13:33:22.808000",
+       "gps": true,
+       "manual": false,
+       "place": "Hejian Road · Zhangjiang · Pudong",
+       "note": null,
+       "jpg": "media/full/img_8547.jpg",
+       "thumb": "media/thumbs/img_8547.jpg"
+      }
+     ]
+    }
+   ],
+   "count": 18
+  },
+  {
+   "id": "university",
+   "dates": [
+    "2026-11-27"
+   ],
+   "groups": [
+    {
+     "id": "university-1",
+     "scene": "2026-11-27_01",
+     "place": "SHUTCM campus · Zhangjiang",
+     "key": "img_8464",
+     "caption": {
+      "en": "SHUTCM — the conference building.",
+      "ru": "SHUTCM — конференц-корпус.",
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-27 10:42:49.788000",
+      "end": "2026-11-27 10:42:49.788000"
+     },
+     "center": [
+      31.196019,
+      121.594917
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8464.HEIC",
+       "time": "2026-11-27 10:42:49.788000",
+       "gps": true,
+       "manual": false,
+       "place": "SHUTCM campus · Zhangjiang",
+       "note": null,
+       "jpg": "media/full/img_8464.jpg",
+       "thumb": "media/thumbs/img_8464.jpg"
+      }
+     ]
+    },
+    {
+     "id": "university-2",
+     "scene": "2026-11-27_01",
+     "place": "SHUTCM campus · Zhangjiang",
+     "key": "img_8467",
+     "caption": {
+      "en": "Conference building — the lobby; the technical committee board.",
+      "ru": "Конференц-корпус — фойе; стенд технического комитета.",
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-27 10:50:35.664000",
+      "end": "2026-11-27 10:50:49.724000"
+     },
+     "center": [
+      31.195087,
+      121.595954
+     ],
+     "layout": "angles",
+     "photos": [
+      {
+       "file": "IMG_8467.HEIC",
+       "time": "2026-11-27 10:50:35.664000",
+       "gps": true,
+       "manual": false,
+       "place": "SHUTCM campus · Zhangjiang",
+       "note": null,
+       "jpg": "media/full/img_8467.jpg",
+       "thumb": "media/thumbs/img_8467.jpg"
+      },
+      {
+       "file": "IMG_8468.HEIC",
+       "time": "2026-11-27 10:50:49.724000",
+       "gps": true,
+       "manual": false,
+       "place": "SHUTCM campus · Zhangjiang",
+       "note": null,
+       "jpg": "media/full/img_8468.jpg",
+       "thumb": "media/thumbs/img_8468.jpg"
+      }
+     ]
+    },
+    {
+     "id": "university-3",
+     "scene": "2026-11-27_01",
+     "place": "SHUTCM campus · Zhangjiang",
+     "key": "img_8507",
+     "caption": {
+      "en": "Open-space office for students.",
+      "ru": "Опенспейс для студентов.",
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-27 11:41:54.755000",
+      "end": "2026-11-27 11:41:54.755000"
+     },
+     "center": [
+      31.197169,
+      121.592256
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8507.HEIC",
+       "time": "2026-11-27 11:41:54.755000",
+       "gps": true,
+       "manual": false,
+       "place": "SHUTCM campus · Zhangjiang",
+       "note": null,
+       "jpg": "media/full/img_8507.jpg",
+       "thumb": "media/thumbs/img_8507.jpg"
+      }
+     ]
+    },
+    {
+     "id": "university-4",
+     "scene": "2026-11-27_01",
+     "place": "SHUTCM campus · Zhangjiang",
+     "key": "img_8509",
+     "caption": {
+      "en": "School of TCM at SHUTCM — the name wall.",
+      "ru": "Школа традиционной китайской медицины SHUTCM — стена с названием.",
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-27 11:43:27.419000",
+      "end": "2026-11-27 11:43:27.419000"
+     },
+     "center": [
+      31.197169,
+      121.592256
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8509.HEIC",
+       "time": "2026-11-27 11:43:27.419000",
+       "gps": true,
+       "manual": false,
+       "place": "SHUTCM campus · Zhangjiang",
+       "note": null,
+       "jpg": "media/full/img_8509.jpg",
+       "thumb": "media/thumbs/img_8509.jpg"
+      }
+     ]
+    },
+    {
+     "id": "university-5",
+     "scene": "2026-11-27_01",
+     "place": "SHUTCM campus · Zhangjiang",
+     "key": "img_8510",
+     "caption": {
+      "en": "The medicinal plant garden.",
+      "ru": "Сад лекарственных растений.",
+      "draft": true,
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-27 11:49:02.761000",
+      "end": "2026-11-27 11:49:02.761000"
+     },
+     "center": [
+      31.199039,
+      121.593719
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8510.HEIC",
+       "time": "2026-11-27 11:49:02.761000",
+       "gps": true,
+       "manual": false,
+       "place": "SHUTCM campus · Zhangjiang",
+       "note": null,
+       "jpg": "media/full/img_8510.jpg",
+       "thumb": "media/thumbs/img_8510.jpg"
+      }
+     ]
+    },
+    {
+     "id": "university-6",
+     "scene": "uni-inside",
+     "place": "SHUTCM main building — corridor",
+     "key": "img_8486",
+     "caption": {
+      "en": "Inside the university building.",
+      "ru": "Внутри университетского корпуса.",
+      "draft": true,
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-27 11:31:12.108000",
+      "end": "2026-11-27 11:40:00.597000"
+     },
+     "center": [
+      31.196305,
+      121.593518
+     ],
+     "layout": "grid",
+     "photos": [
+      {
+       "file": "IMG_8486.HEIC",
+       "time": "2026-11-27 11:31:12.108000",
+       "gps": true,
+       "manual": false,
+       "place": "SHUTCM main building — corridor",
+       "note": null,
+       "jpg": "media/full/img_8486.jpg",
+       "thumb": "media/thumbs/img_8486.jpg"
+      },
+      {
+       "file": "meme-coffee-robot-hand.HEIC",
+       "time": "2026-11-27 11:32:33.062000",
+       "gps": true,
+       "manual": false,
+       "place": "SHUTCM main building — corridor",
+       "note": null,
+       "jpg": "media/full/meme-coffee-robot-hand.jpg",
+       "thumb": "media/thumbs/meme-coffee-robot-hand.jpg"
+      },
+      {
+       "file": "IMG_8505.HEIC",
+       "time": "2026-11-27 11:39:25.029000",
+       "gps": true,
+       "manual": true,
+       "place": "SHUTCM main building — corridor",
+       "note": "Poster panel 严隽陶 (Yan Juntao) from the 诲人不倦 \"Teaching without weariness\" masters wall: Shanghai Famous TCM Doctor,终身教授 (lifelong professor) at SHUTCM, first-ever doctoral supervisor of Tuina (Chinese therapeutic massage) in China, representative inheritor of the national intangible heritage \"Ding's Tuina Therapy\" (丁氏推拿), recipient of the National Teaching Achievement Award (first prize). Location = midpoint of GPS-fixed photos taken ±2 min (IMG_8502/8507).",
+       "jpg": "media/full/img_8505.jpg",
+       "thumb": "media/thumbs/img_8505.jpg"
+      },
+      {
+       "file": "IMG_8506.HEIC",
+       "time": "2026-11-27 11:40:00.597000",
+       "gps": true,
+       "manual": true,
+       "place": "SHUTCM main building — corridor",
+       "note": "The long blue-columned corridor on floor 5 (门牌 5304-) where the Yan Juntao poster panel hangs.",
+       "jpg": "media/full/img_8506.jpg",
+       "thumb": "media/thumbs/img_8506.jpg"
+      }
+     ]
+    },
+    {
+     "id": "university-7",
+     "scene": "uni-outdoor",
+     "place": "",
+     "key": "img_8498",
+     "caption": {
+      "en": "The campus — plaza and trees.",
+      "ru": "Кампус — площадь и деревья.",
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-27 11:33:02.691000",
+      "end": "2026-11-27 11:35:59.201000"
+     },
+     "center": [
+      31.196221,
+      121.593477
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8498.HEIC",
+       "time": "2026-11-27 11:33:02.691000",
+       "gps": true,
+       "manual": false,
+       "place": "",
+       "note": null,
+       "jpg": "media/full/img_8498.jpg",
+       "thumb": "media/thumbs/img_8498.jpg"
+      },
+      {
+       "file": "IMG_8500.HEIC",
+       "time": "2026-11-27 11:34:29.831000",
+       "gps": true,
+       "manual": false,
+       "place": "",
+       "note": null,
+       "jpg": "media/full/img_8500.jpg",
+       "thumb": "media/thumbs/img_8500.jpg"
+      },
+      {
+       "file": "IMG_8501.HEIC",
+       "time": "2026-11-27 11:35:59.201000",
+       "gps": true,
+       "manual": false,
+       "place": "",
+       "note": null,
+       "jpg": "media/full/img_8501.jpg",
+       "thumb": "media/thumbs/img_8501.jpg"
+      }
+     ]
+    }
+   ],
+   "count": 13
+  },
+  {
+   "id": "labs",
+   "dates": [
+    "2026-11-27"
+   ],
+   "groups": [
+    {
+     "id": "labs-1",
+     "scene": "2026-11-27_01",
+     "place": "SHUTCM laboratories",
+     "key": "img_8470",
+     "caption": {
+      "en": "The laboratory building — research labs and a teaching room.",
+      "ru": "Научный корпус: исследовательские лаборатории и учебая аудитория.",
+      "draft": true,
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-27 11:11:03.774000",
+      "end": "2026-11-27 11:20:45"
+     },
+     "center": [
+      31.194815,
+      121.596407
+     ],
+     "layout": "video",
+     "photos": [
+      {
+       "file": "IMG_8470.HEIC",
+       "time": "2026-11-27 11:11:03.774000",
+       "gps": true,
+       "manual": false,
+       "place": "SHUTCM laboratories",
+       "note": null,
+       "jpg": "media/full/img_8470.jpg",
+       "thumb": "media/thumbs/img_8470.jpg"
+      },
+      {
+       "file": "IMG_8471.HEIC",
+       "time": "2026-11-27 11:12:49.636000",
+       "gps": true,
+       "manual": false,
+       "place": "SHUTCM laboratories",
+       "note": null,
+       "jpg": "media/full/img_8471.jpg",
+       "thumb": "media/thumbs/img_8471.jpg"
+      },
+      {
+       "file": "IMG_8472.HEIC",
+       "time": "2026-11-27 11:15:41.002000",
+       "gps": true,
+       "manual": false,
+       "place": "SHUTCM laboratories",
+       "note": null,
+       "jpg": "media/full/img_8472.jpg",
+       "thumb": "media/thumbs/img_8472.jpg"
+      },
+      {
+       "file": "IMG_8473.MOV",
+       "time": "2026-11-27 11:17:34",
+       "gps": true,
+       "manual": false,
+       "place": "SHUTCM laboratories",
+       "note": null,
+       "mp4": "media/video/img_8473.mp4",
+       "poster": "media/video/img_8473.jpg"
+      },
+      {
+       "file": "IMG_8474.MOV",
+       "time": "2026-11-27 11:20:07",
+       "gps": true,
+       "manual": false,
+       "place": "SHUTCM laboratories",
+       "note": null,
+       "mp4": "media/video/img_8474.mp4",
+       "poster": "media/video/img_8474.jpg"
+      },
+      {
+       "file": "IMG_8475.MOV",
+       "time": "2026-11-27 11:20:45",
+       "gps": true,
+       "manual": false,
+       "place": "SHUTCM laboratories",
+       "note": null,
+       "mp4": "media/video/img_8475.mp4",
+       "poster": "media/video/img_8475.jpg"
+      }
+     ]
+    },
+    {
+     "id": "labs-2",
+     "scene": "2026-11-27_01",
+     "place": "SHUTCM laboratories",
+     "key": "img_8508",
+     "caption": {
+      "en": "A lab bench.",
+      "ru": "Лабораторный стол.",
+      "confirmed": true
+     },
+     "time": {
+      "start": "2026-11-27 11:42:16.817000",
+      "end": "2026-11-27 11:42:16.817000"
+     },
+     "center": [
+      31.197169,
+      121.592256
+     ],
+     "layout": "single",
+     "photos": [
+      {
+       "file": "IMG_8508.HEIC",
+       "time": "2026-11-27 11:42:16.817000",
+       "gps": true,
+       "manual": false,
+       "place": "SHUTCM laboratories",
+       "note": null,
+       "jpg": "media/full/img_8508.jpg",
+       "thumb": "media/thumbs/img_8508.jpg"
+      }
+     ]
+    }
+   ],
+   "count": 7
+  }
+ ]
+}

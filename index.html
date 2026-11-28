@@ -1,0 +1,212 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shanghai · Report about visiting BIBE2026</title>
+<meta name="description" content="A photo map of three days in Shanghai: the city, the IEEE BIBE2026 conference, SHUTCM campus and labs. EN/RU.">
+<meta property="og:title" content="Shanghai · Report about visiting BIBE2026">
+<meta property="og:description" content="A photo map of three days in Shanghai: the city, the IEEE BIBE2026 conference, SHUTCM campus and labs.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 2h8l4 4-8 8L0 6z' fill='%23b9892f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="assets/base.css">
+<style>
+.hero { min-height: 46vh; display: grid; place-items: center; text-align: center;
+  background: #faf8f3 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f6f1e6'/%3E%3Cstop offset='.5' stop-color='%23fbf9f4'/%3E%3Cstop offset='1' stop-color='%23f1ebdd'/%3E%3C/linearGradient%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.006 .014' numOctaves='5' seed='8' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='240' xChannelSelector='R' yChannelSelector='G'/%3E%3C/filter%3E%3Cfilter id='q'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.01 .005' numOctaves='4' seed='3' result='n2'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n2' scale='170'/%3E%3C/filter%3E%3C/defs%3E%3Crect width='1600' height='900' fill='url(%23g)'/%3E%3Cg filter='url(%23m)' fill='none' stroke='%23cfa14f'%3E%3Cpath d='M-100 120 C 300 60, 700 220, 1100 140 S 1700 200, 1800 120' stroke-width='34' opacity='.10'/%3E%3Cpath d='M-100 340 C 350 260, 750 430, 1150 330 S 1700 400, 1800 320' stroke-width='20' opacity='.16'/%3E%3Cpath d='M-100 560 C 320 500, 720 640, 1120 550 S 1700 620, 1800 540' stroke-width='46' opacity='.08'/%3E%3Cpath d='M-100 780 C 340 720, 740 860, 1140 770 S 1700 840, 1800 760' stroke-width='26' opacity='.12'/%3E%3C/g%3E%3Cg filter='url(%23q)' fill='none' stroke='%23a8763a'%3E%3Cpath d='M-100 220 C 300 180, 640 300, 980 230 S 1600 300, 1800 240' stroke-width='6' opacity='.20'/%3E%3Cpath d='M-100 460 C 360 400, 700 520, 1040 450 S 1660 520, 1800 460' stroke-width='3' opacity='.28'/%3E%3Cpath d='M-100 670 C 320 620, 660 740, 1000 660 S 1620 730, 1800 670' stroke-width='5' opacity='.18'/%3E%3Cpath d='M-100 60 C 300 20, 640 140, 980 70 S 1600 130, 1800 70' stroke-width='2.5' opacity='.22'/%3E%3C/g%3E%3C/svg%3E") center / cover; }
+.hero .inner { padding: 11vh 24px 8vh; }
+.hero h1 { font: 400 clamp(32px, 5.6vw, 62px)/1.15 var(--serif); }
+.hero .rule { width: 110px; margin: 22px auto; }
+.hero .path { font: 500 12px/1 var(--mono); letter-spacing: .12em; color: var(--gold); }
+.hero .conf { display: inline-block; margin-top: 22px; font: 500 12px/1 var(--mono);
+  letter-spacing: .08em; color: var(--gold); text-decoration: none;
+  border-bottom: 1px dashed var(--hair); padding-bottom: 5px; }
+.hero .conf:hover { border-bottom-style: solid; }
+main { max-width: 1180px; margin: 0 auto; padding: 24px 24px 40px; }
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 34px; }
+.card { cursor: pointer; }
+.card .mosaic { display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: 1fr 1fr;
+  gap: 3px; height: 300px; overflow: hidden; }
+.card .mosaic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.card .mosaic img:first-child { grid-row: 1 / 3; }
+.card:hover .mosaic img:first-child { filter: brightness(1.05) sepia(.08); }
+.card .cpath { font: 500 11px/1 var(--mono); letter-spacing: .1em; color: var(--gold); margin-top: 16px; }
+.card h2 { font-weight: 400; font-size: 26px; margin: 8px 0 2px; }
+.card .meta { color: var(--muted); font: 400 11.5px/1.4 var(--mono); letter-spacing: .04em; }
+.card .hair { margin-top: 14px; }
+/* chapter view */
+#chapter { display: none; }
+.back { display: inline-block; margin: 8px 0 20px; color: var(--gold); font: 500 12px/1 var(--mono);
+  letter-spacing: .1em; cursor: pointer; }
+.cpath-lg { font: 500 12px/1 var(--mono); letter-spacing: .12em; color: var(--gold); }
+#chapter h1 { font-weight: 400; font-size: clamp(28px, 4vw, 46px); margin: 6px 0 6px; }
+#dates { color: var(--muted); font: 400 11.5px/1.4 var(--mono); letter-spacing: .04em; }
+/* two-column: fixed map + small TOC on the left, stops on the right */
+.cbody { display: grid; grid-template-columns: 296px minmax(0, 1fr); gap: 46px; margin-top: 30px; align-items: start; }
+.cleft { position: sticky; top: 22px; }
+#map { height: 230px; border: 1px solid var(--hair); }
+.toc { margin-top: 18px; border-top: 1px dashed var(--hair); }
+.toc .cap { font: 500 10px/1 var(--mono); letter-spacing: .16em; color: var(--gold);
+  text-transform: uppercase; padding: 12px 0 6px; }
+.toc a { display: grid; grid-template-columns: 32px 1fr auto; gap: 10px; align-items: baseline;
+  padding: 7px 0; cursor: pointer; border-bottom: 1px solid rgba(185,137,47,.12); color: var(--muted); }
+.toc a .n { font: 500 11px/1.4 var(--mono); color: var(--gold); white-space: nowrap; }
+.toc a .l { font: 400 13px/1.35 var(--serif); color: var(--ink); opacity: .72; transition: opacity .15s; }
+.toc a:hover .l { opacity: 1; }
+.toc a.on .l { opacity: 1; }
+.toc a.on { background: linear-gradient(90deg, rgba(185,137,47,.09), transparent); }
+.toc a.on .n::before { content: "▸ "; }
+.stop { padding: 40px 0 6px; scroll-margin-top: 22px; }
+.stop:first-child { padding-top: 0; }
+.stop .ghead { display: grid; grid-template-columns: 90px minmax(0,1fr); gap: 20px; align-items: baseline; }
+.stop .ghead .lbl { text-align: right; }
+.stop .ghead .lbl .n { font: 500 12px/1 var(--mono); color: var(--gold); }
+.stop .ghead .lbl .tm { display: block; margin-top: 6px; font: 400 10px/1 var(--mono); color: var(--muted); }
+.stop h3 { font-weight: 400; font-size: clamp(19px, 2.2vw, 26px); line-height: 1.35; }
+.stop .body { margin: 18px 0 0 110px; }
+.lay-single { max-width: 680px; }
+.lay-angles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; }
+.lay-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 5px; }
+.lay-video { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 5px; }
+@media (max-width: 880px) { .cards { grid-template-columns: 1fr; }
+  .cbody { grid-template-columns: 1fr; gap: 26px; } .cleft { position: static; } #map { height: 200px; }
+  .toc { display: none; }
+  .stop .ghead { grid-template-columns: 1fr; } .stop .ghead .lbl { text-align: left; }
+  .stop .body { margin-left: 0; } }
+</style></head><body>
+<header class="hero">
+  <div class="veil"></div>
+  <div class="inner">
+    <div class="path" id="kicker"></div>
+    <div class="rule hair"></div>
+    <h1 class="serif" id="trip"></h1>
+    <a class="conf" id="conf" href="https://www.bibeconference.com/" target="_blank" rel="noopener">www.bibeconference.com ↗</a>
+  </div>
+</header>
+<main>
+  <section id="landing">
+    <div class="cards" id="cards"></div>
+  </section>
+  <section id="chapter">
+    <span class="back" id="back"></span>
+    <div class="cpath-lg" id="ckicker"></div>
+    <h1 class="serif" id="ctitle"></h1>
+    <div id="dates"></div>
+    <div class="cbody">
+      <aside class="cleft">
+        <div id="map"></div>
+        <nav class="toc" id="toc"><div class="cap" id="toc-cap"></div></nav>
+      </aside>
+      <div id="stops"></div>
+    </div>
+  </section>
+</main>
+<footer class="foot"><hr class="hair"><span id="foot"></span></footer>
+<script src="vendor/leaflet.js"></script><script src="assets/app.js"></script>
+<script>
+const hhmm = (iso) => (iso || "").slice(11, 16);
+const timeLabel = (g) => {
+  const s = hhmm((g.time || {}).start), e = hhmm((g.time || {}).end);
+  return (!s || s === e) ? s : `${s}–${e}`;
+};
+loadData().then(() => {
+  langToggle(); lightbox();
+  document.getElementById("kicker").innerHTML = "~/shanghai · 2026-11-26 → 28";
+  document.getElementById("trip").innerHTML = T(TRIP.en, TRIP.ru);
+  document.getElementById("foot").innerHTML = "[ shutcm · bibe · 2026 ]";
+  const cards = document.getElementById("cards");
+  DATA.chapters.forEach((ch, i) => {
+    const thumbs = ch.groups.flatMap(g => g.photos.filter(p => !p.mp4).map(p => p.thumb)).slice(0, 3);
+    const c = document.createElement("article"); c.className = "card";
+    c.innerHTML = `<div class="mosaic">${thumbs.map(t => `<img loading="lazy" src="${BASE + t}" alt="">`).join("")}</div>
+      <div class="cpath">~/shanghai/${ch.id}</div>
+      <h2 class="serif">${T(TITLES[ch.id].en, TITLES[ch.id].ru)}</h2>
+      <div class="meta">${T(
+        `${ch.groups.length} stops · ${ch.count} photos · ${ch.dates[0]}${ch.dates.length > 1 ? " → " + ch.dates[1] : ""}`,
+        `${stopsW(ch.groups.length, true)} · ${photosW(ch.count, true)} · ${ch.dates[0]}${ch.dates.length > 1 ? " → " + ch.dates[1] : ""}`)}</div>
+      <hr class="hair">`;
+    c.onclick = () => location.hash = "#" + ch.id;
+    cards.appendChild(c);
+  });
+  let map = null, marks = [], cur = null, io = null, setActiveCur = null;
+  const _q = new URLSearchParams(location.search), SHOT = !!_q.get("scroll");
+
+  function showChapter(id) {
+    const ch = DATA.chapters.find(c => c.id === id);
+    cur = ch ? id : null;
+    document.getElementById("landing").style.display = ch ? "none" : "block";
+    document.getElementById("chapter").style.display = ch ? "block" : "none";
+    document.getElementById("back").innerHTML = "← ~/shanghai";
+    if (io) { io.disconnect(); io = null; }
+    if (!ch) return;
+    const idx = String(DATA.chapters.indexOf(ch) + 1).padStart(2, "0");
+    document.getElementById("ckicker").innerHTML = `~/shanghai/${ch.id} · ${idx}`;
+    document.getElementById("ctitle").innerHTML = T(TITLES[ch.id].en, TITLES[ch.id].ru);
+    document.getElementById("dates").innerHTML = T(
+      ch.dates.join(" → ") + "  ·  " + stopsW(ch.groups.length) + " · " + photosW(ch.count),
+      ch.dates.join(" → ") + "  ·  " + stopsW(ch.groups.length, true) + " · " + photosW(ch.count, true));
+    document.getElementById("toc-cap").innerHTML = T("on this page", "на этой странице");
+    const stops = document.getElementById("stops"); stops.innerHTML = "";
+    const toc = document.getElementById("toc");
+    toc.querySelectorAll("a").forEach(a => a.remove());
+
+    ch.groups.forEach((g, i) => {
+      const d = document.createElement("div"); d.className = "stop"; d.id = "stop-" + i;
+      d.innerHTML = `<div class="ghead"><div class="lbl"><span class="n">${String(i + 1).padStart(2, "0")}</span>
+          <span class="tm">${timeLabel(g)}</span></div>
+          <h3 class="serif">${T(captionFor(g, "en"), captionFor(g, "ru"))}</h3></div>
+          <div class="body">${mediaHTML(g)}</div><hr class="hair" style="margin-top:28px">`;
+      stops.appendChild(d);
+
+      const a = document.createElement("a");
+      a.innerHTML = `<span class="n">${String(i + 1).padStart(2, "0")}</span>
+        <span class="l">${T(captionFor(g, "en"), captionFor(g, "ru"))}</span>
+        <span class="t">${timeLabel(g)}</span>`;
+      a.onclick = () => document.getElementById("stop-" + i).scrollIntoView({ behavior: "smooth", block: "start" });
+      toc.appendChild(a);
+    });
+
+    if (!map) map = makeMap(document.getElementById("map"));
+    marks.forEach(m => map.removeLayer(m)); marks = [];
+    ch.groups.forEach(g => marks.push(
+      L.marker(gcj(g.center[0], g.center[1]), { icon: gemIcon(false) }).addTo(map)));
+    const r = chapterRoute(ch); if (r) { marks.push(r.addTo(map)); }
+    const pts = gcjAll(ch.groups.map(g => g.center).filter(c => c[0] != null));
+    const tocLinks = [...toc.querySelectorAll("a")];
+    const setActive = (i) => {
+      tocLinks.forEach((a, j) => a.classList.toggle("on", j === i));
+      marks.slice(0, ch.groups.length).forEach((m, j) => m.setIcon(gemIcon(j === i)));
+      if (ch.groups[i]) map.panTo(gcj(ch.groups[i].center[0], ch.groups[i].center[1]), { animate: !SHOT });
+    };
+    setTimeout(() => { map.invalidateSize();
+      if (pts.length > 1) map.fitBounds(pts, { padding: [24, 24] }); else map.setView(pts[0], 14);
+      setActive(0); }, 0);
+
+    // scrollspy: highlight the stop in view → TOC row + map marker
+    io = new IntersectionObserver((entries) => {
+      let best = null;
+      entries.forEach(e => { if (e.isIntersecting) {
+        const i = +e.target.id.slice(5); if (best === null) best = i; } });
+      if (best !== null) setActive(best);
+    }, { rootMargin: "-18% 0px -70% 0px", threshold: 0 });
+    stops.querySelectorAll(".stop").forEach(s => io.observe(s));
+    setActiveCur = setActive;
+
+    window.scrollTo(0, 0);
+  }
+  const route = () => showChapter(location.hash.slice(1));
+  window.addEventListener("hashchange", route);
+  document.getElementById("back").onclick = () => location.hash = "";
+  route();
+
+  // screenshot helper: ?scroll=N (px) / ?open=KEY — used only when shooting previews
+  if (_q.get("scroll")) setTimeout(() => {
+    const y = +_q.get("scroll");
+    window.scrollTo(0, y);
+    let idx = 0;
+    document.querySelectorAll(".stop").forEach((e, i) => { if (e.offsetTop <= y + 200) idx = i; });
+    if (setActiveCur) setActiveCur(idx);
+  }, 1200);
+  if (_q.get("open") && typeof openStop === "function") setTimeout(() => {
+    const g = DATA.chapters.find(c => c.id === cur)?.groups.find(g => g.key === _q.get("open"));
+    if (g) openStop(g);
+  }, 1200);
+});
+</script></body></html>
