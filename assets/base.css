@@ -65,6 +65,10 @@ figure.shot figcaption { margin-top: 6px; font: 400 12px/1.4 var(--sans); color:
   background: rgba(23,19,14,.92); cursor: zoom-out; }
 .lb.open { display: grid; }
 .lb img { max-width: 92vw; max-height: 90vh; border: 1px solid var(--gold); }
+.lb.loading img { visibility: hidden; }
+.lb.loading::after { content: ""; width: 34px; height: 34px; border-radius: 50%;
+  border: 3px solid rgba(255, 255, 255, .25); border-top-color: #fff; animation: lb-spin .8s linear infinite; }
+@keyframes lb-spin { to { transform: rotate(1turn); } }
 
 a { color: inherit; }
 .foot { padding: 48px 24px 64px; text-align: center; color: var(--muted);

@@ -53,20 +53,32 @@ function lightbox() {
   lb.tabIndex = -1;
   lb.innerHTML = "<img alt=''>";
   document.body.appendChild(lb);
-  let opener = null;
+  const im = lb.querySelector("img");
+  let opener = null, want = null;
+  const show = (url, alt) => {
+    want = url;
+    im.alt = alt; lb.setAttribute("aria-label", alt || "Photo");
+    const abs = new URL(url, location.href).href;
+    if ((im.currentSrc || im.src) === abs && im.complete) { lb.classList.remove("loading"); return; }
+    im.removeAttribute("src");
+    lb.classList.add("loading");
+    const pre = new Image();
+    pre.onload = () => { if (want === url) { im.src = url; lb.classList.remove("loading"); } };
+    pre.onerror = () => { if (want === url) lb.classList.remove("loading"); };
+    pre.src = url;
+  };
   const close = () => {
     if (!lb.classList.contains("open")) return;
-    lb.classList.remove("open");
+    lb.classList.remove("open", "loading");
+    want = null;
     if (opener && opener.focus) opener.focus();
     opener = null;
   };
   const open = (fig) => {
     const img = fig.querySelector("img") || fig;
-    lb.querySelector("img").src = fig.dataset.full;
-    lb.querySelector("img").alt = img.alt || "";
-    lb.setAttribute("aria-label", img.alt || "Photo");
-    opener = fig.hasAttribute("tabindex") ? fig : fig.querySelector("img") || fig;
+    opener = fig.hasAttribute("tabindex") ? fig : img || fig;
     lb.classList.add("open");
+    show(fig.dataset.full, img.alt || "");
     lb.focus();
   };
   lb.onclick = close;
