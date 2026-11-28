@@ -27,6 +27,7 @@ function langToggle() {
   document.body.appendChild(el);
   const set = (l) => {
     document.body.dataset.lang = l;
+    document.documentElement.lang = l;
     localStorage.setItem("lang", l);
     el.querySelectorAll("button").forEach(b => b.classList.toggle("on", b.dataset.l === l));
   };
@@ -47,15 +48,41 @@ const photosW = (n, ru) => ru ? n + " фото" : n + " photos";
 function lightbox() {
   const lb = document.createElement("div");
   lb.className = "lb";
+  lb.setAttribute("role", "dialog");
+  lb.setAttribute("aria-label", "Photo");
+  lb.tabIndex = -1;
   lb.innerHTML = "<img alt=''>";
   document.body.appendChild(lb);
-  lb.onclick = () => lb.classList.remove("open");
-  document.addEventListener("click", (e) => {
-    const img = e.target.closest("figure.shot[data-full] img");
-    if (!img) return;
-    e.preventDefault();
-    lb.querySelector("img").src = img.closest("figure.shot").dataset.full;
+  let opener = null;
+  const close = () => {
+    if (!lb.classList.contains("open")) return;
+    lb.classList.remove("open");
+    if (opener && opener.focus) opener.focus();
+    opener = null;
+  };
+  const open = (fig) => {
+    const img = fig.querySelector("img") || fig;
+    lb.querySelector("img").src = fig.dataset.full;
+    lb.querySelector("img").alt = img.alt || "";
+    lb.setAttribute("aria-label", img.alt || "Photo");
+    opener = fig.hasAttribute("tabindex") ? fig : fig.querySelector("img") || fig;
     lb.classList.add("open");
+    lb.focus();
+  };
+  lb.onclick = close;
+  document.addEventListener("click", (e) => {
+    const fig = e.target.closest("figure.shot[data-full]");
+    if (!fig) return;
+    e.preventDefault();
+    open(fig);
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") { close(); return; }
+    if ((e.key === "Enter" || e.key === " ") &&
+        document.activeElement && document.activeElement.matches("figure.shot[data-full]")) {
+      e.preventDefault();
+      open(document.activeElement);
+    }
   });
 }
 
@@ -66,7 +93,8 @@ function mediaHTML(g) {
   const items = g.photos.map(p => {
     if (p.mp4) return `<figure class="shot"><video controls preload="none"
       poster="${BASE + p.poster}" src="${BASE + p.mp4}"></video></figure>`;
-    return `<figure class="shot" data-full="${BASE + p.jpg}">
+    return `<figure class="shot" data-full="${BASE + p.jpg}" tabindex="0" role="button"
+      aria-label="${esc(p.place)}" style="${p.ar ? `aspect-ratio:${p.ar};` : ""}">
       <img loading="lazy" src="${BASE + p.thumb}" alt="${esc(p.place)}"></figure>`;
   });
   switch (g.layout) {

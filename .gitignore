@@ -10,3 +10,4 @@ data/*
 
 # OS noise
 .DS_Store
+.dsh/

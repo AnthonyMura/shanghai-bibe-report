@@ -5,6 +5,9 @@
 <meta property="og:title" content="Shanghai · Report about visiting BIBE2026">
 <meta property="og:description" content="A photo map of three days in Shanghai: the city, the IEEE BIBE2026 conference, SHUTCM campus and labs.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://anthonymura.github.io/shanghai-bibe-report/">
+<meta property="og:image" content="https://anthonymura.github.io/shanghai-bibe-report/data/web/media/full/img_8415.jpg">
+<meta name="theme-color" content="#faf8f3">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 2h8l4 4-8 8L0 6z' fill='%23b9892f'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="vendor/leaflet.css">
 <link rel="stylesheet" href="assets/base.css">
@@ -21,7 +24,7 @@
 .hero .conf:hover { border-bottom-style: solid; }
 main { max-width: 1180px; margin: 0 auto; padding: 24px 24px 40px; }
 .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 34px; }
-.card { cursor: pointer; }
+.card { cursor: pointer; display: block; color: inherit; text-decoration: none; }
 .card .mosaic { display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: 1fr 1fr;
   gap: 3px; height: 300px; overflow: hidden; }
 .card .mosaic img { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -34,9 +37,10 @@ main { max-width: 1180px; margin: 0 auto; padding: 24px 24px 40px; }
 /* chapter view */
 #chapter { display: none; }
 .back { display: inline-block; margin: 8px 0 20px; color: var(--gold); font: 500 12px/1 var(--mono);
-  letter-spacing: .1em; cursor: pointer; }
+  letter-spacing: .1em; cursor: pointer; text-decoration: none; border-bottom: 1px dashed transparent; }
+.back:hover { border-bottom-color: var(--hair); }
 .cpath-lg { font: 500 12px/1 var(--mono); letter-spacing: .12em; color: var(--gold); }
-#chapter h1 { font-weight: 400; font-size: clamp(28px, 4vw, 46px); margin: 6px 0 6px; }
+#chapter h2 { font-weight: 400; font-size: clamp(28px, 4vw, 46px); margin: 6px 0 6px; text-wrap: balance; }
 #dates { color: var(--muted); font: 400 11.5px/1.4 var(--mono); letter-spacing: .04em; }
 /* two-column: fixed map + small TOC on the left, stops on the right */
 .cbody { display: grid; grid-template-columns: 296px minmax(0, 1fr); gap: 46px; margin-top: 30px; align-items: start; }
@@ -62,15 +66,27 @@ main { max-width: 1180px; margin: 0 auto; padding: 24px 24px 40px; }
 .stop h3 { font-weight: 400; font-size: clamp(19px, 2.2vw, 26px); line-height: 1.35; }
 .stop .body { margin: 18px 0 0 110px; }
 .lay-single { max-width: 680px; }
-.lay-angles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; }
-.lay-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 5px; }
-.lay-video { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 5px; }
+.lay-angles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 5px; }
+.lay-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 5px; }
+.lay-video { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 5px; }
 @media (max-width: 880px) { .cards { grid-template-columns: 1fr; }
   .cbody { grid-template-columns: 1fr; gap: 26px; } .cleft { position: static; } #map { height: 200px; }
   .toc { display: none; }
   .stop .ghead { grid-template-columns: 1fr; } .stop .ghead .lbl { text-align: left; }
   .stop .body { margin-left: 0; } }
+/* state-of-the-art pass: focus, reduced motion, a11y */
+h1, h2, h3 { text-wrap: balance; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 2px; }
+.skip { position: fixed; top: 8px; left: 8px; z-index: 3000; background: var(--gold); color: #fff;
+  padding: 9px 14px; font: 500 12px/1 var(--mono); letter-spacing: .08em; text-decoration: none;
+  transform: translateY(-240%); transition: transform .15s; }
+.skip:focus { transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
 </style></head><body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="hero">
   <div class="veil"></div>
   <div class="inner">
@@ -80,14 +96,14 @@ main { max-width: 1180px; margin: 0 auto; padding: 24px 24px 40px; }
     <a class="conf" id="conf" href="https://www.bibeconference.com/" target="_blank" rel="noopener">www.bibeconference.com ↗</a>
   </div>
 </header>
-<main>
+<main id="main">
   <section id="landing">
     <div class="cards" id="cards"></div>
   </section>
   <section id="chapter">
-    <span class="back" id="back"></span>
+    <a class="back" id="back" href="#"></a>
     <div class="cpath-lg" id="ckicker"></div>
-    <h1 class="serif" id="ctitle"></h1>
+    <h2 class="serif" id="ctitle"></h2>
     <div id="dates"></div>
     <div class="cbody">
       <aside class="cleft">
@@ -114,7 +130,7 @@ loadData().then(() => {
   const cards = document.getElementById("cards");
   DATA.chapters.forEach((ch, i) => {
     const thumbs = ch.groups.flatMap(g => g.photos.filter(p => !p.mp4).map(p => p.thumb)).slice(0, 3);
-    const c = document.createElement("article"); c.className = "card";
+    const c = document.createElement("a"); c.className = "card"; c.href = "#" + ch.id;
     c.innerHTML = `<div class="mosaic">${thumbs.map(t => `<img loading="lazy" src="${BASE + t}" alt="">`).join("")}</div>
       <div class="cpath">~/shanghai/${ch.id}</div>
       <h2 class="serif">${T(TITLES[ch.id].en, TITLES[ch.id].ru)}</h2>
@@ -122,11 +138,11 @@ loadData().then(() => {
         `${ch.groups.length} stops · ${ch.count} photos · ${ch.dates[0]}${ch.dates.length > 1 ? " → " + ch.dates[1] : ""}`,
         `${stopsW(ch.groups.length, true)} · ${photosW(ch.count, true)} · ${ch.dates[0]}${ch.dates.length > 1 ? " → " + ch.dates[1] : ""}`)}</div>
       <hr class="hair">`;
-    c.onclick = () => location.hash = "#" + ch.id;
     cards.appendChild(c);
   });
   let map = null, marks = [], cur = null, io = null, setActiveCur = null;
   const _q = new URLSearchParams(location.search), SHOT = !!_q.get("scroll");
+  const REDUCE = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   function showChapter(id) {
     const ch = DATA.chapters.find(c => c.id === id);
@@ -147,19 +163,23 @@ loadData().then(() => {
     const toc = document.getElementById("toc");
     toc.querySelectorAll("a").forEach(a => a.remove());
 
+    const noTime = ch.id === "city";
     ch.groups.forEach((g, i) => {
       const d = document.createElement("div"); d.className = "stop"; d.id = "stop-" + i;
       d.innerHTML = `<div class="ghead"><div class="lbl"><span class="n">${String(i + 1).padStart(2, "0")}</span>
-          <span class="tm">${timeLabel(g)}</span></div>
+          ${noTime ? "" : `<span class="tm">${timeLabel(g)}</span>`}</div>
           <h3 class="serif">${T(captionFor(g, "en"), captionFor(g, "ru"))}</h3></div>
           <div class="body">${mediaHTML(g)}</div><hr class="hair" style="margin-top:28px">`;
       stops.appendChild(d);
 
       const a = document.createElement("a");
+      a.tabIndex = 0; a.setAttribute("role", "link");
       a.innerHTML = `<span class="n">${String(i + 1).padStart(2, "0")}</span>
         <span class="l">${T(captionFor(g, "en"), captionFor(g, "ru"))}</span>
-        <span class="t">${timeLabel(g)}</span>`;
-      a.onclick = () => document.getElementById("stop-" + i).scrollIntoView({ behavior: "smooth", block: "start" });
+        ${noTime ? "" : `<span class="t">${timeLabel(g)}</span>`}`;
+      const go = () => document.getElementById("stop-" + i).scrollIntoView({ behavior: REDUCE ? "auto" : "smooth", block: "start" });
+      a.onclick = go;
+      a.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
       toc.appendChild(a);
     });
 
@@ -173,7 +193,7 @@ loadData().then(() => {
     const setActive = (i) => {
       tocLinks.forEach((a, j) => a.classList.toggle("on", j === i));
       marks.slice(0, ch.groups.length).forEach((m, j) => m.setIcon(gemIcon(j === i)));
-      if (ch.groups[i]) map.panTo(gcj(ch.groups[i].center[0], ch.groups[i].center[1]), { animate: !SHOT });
+      if (ch.groups[i]) map.panTo(gcj(ch.groups[i].center[0], ch.groups[i].center[1]), { animate: !SHOT && !REDUCE });
     };
     setTimeout(() => { map.invalidateSize();
       if (pts.length > 1) map.fitBounds(pts, { padding: [24, 24] }); else map.setView(pts[0], 14);
@@ -193,7 +213,6 @@ loadData().then(() => {
   }
   const route = () => showChapter(location.hash.slice(1));
   window.addEventListener("hashchange", route);
-  document.getElementById("back").onclick = () => location.hash = "";
   route();
 
   // screenshot helper: ?scroll=N (px) / ?open=KEY — used only when shooting previews
