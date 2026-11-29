@@ -13,3 +13,5 @@ Static site, no build step. English / Russian toggle. Data-driven from
 vendored locally, no external CDNs.
 
 Official conference site: <https://www.bibeconference.com/>
+
+Maintenance guide (run / edit / add photos without tooling): [MANUAL.md](MANUAL.md) (RU).
